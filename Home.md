@@ -10,4 +10,5 @@
 5. To test your update, use the _file in ..._ menu item in a clean image.
 6. When the saved file is ready, choose _publish update..._ from desktop menu and select `title-xy.st`. It will be renamed to `0123title-xy.st` and uploaded to https://lively-web.org/users/bert/St78/updates Additionally, it will be added to the `updates.list` index file.
 7. That's it! Loading updates should fetch your new update too
-8. All update files should be committed to github, too, but we can do that later.
+8. You may want to reset the changes in your image: `Changes init`
+9. All update files should be committed to github, too, but we can do that later.
