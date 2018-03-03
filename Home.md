@@ -12,3 +12,7 @@
 7. That's it! Loading updates should fetch your new update too
 8. You may want to reset the changes in your image: `Changes init`
 9. All update files should be committed to github, too, but we can do that later.
+
+### If something went wrong when uploading the update
+
+The _publish update..._ menu entry fetches `updates.list`, parses it, then renames your update to `0123title-xy.st`, then uploads it. If the upload fails, you have to rename the update back to `title-xy.st` before trying again. The easiest to do so is using _edit file ..._ to load it, then change the filename by clicking in the title area, then saving the file. This method was introduced in update 305.
